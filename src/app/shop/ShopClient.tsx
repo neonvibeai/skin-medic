@@ -200,8 +200,6 @@ export default function ShopClient() {
               className="px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-medium text-slate-800"
             >
               <option value="featured">Sort: Featured (ZO First)</option>
-              <option value="price-asc">Price: Low to High</option>
-              <option value="price-desc">Price: High to Low</option>
               <option value="name-asc">Name: A to Z</option>
             </select>
           </div>
@@ -347,8 +345,6 @@ export default function ShopClient() {
                   className="px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#0a2240]"
                 >
                   <option value="featured">Featured (ZO Skin Health First)</option>
-                  <option value="price-asc">Price: Low to High</option>
-                  <option value="price-desc">Price: High to Low</option>
                   <option value="name-asc">Alphabetical (A - Z)</option>
                 </select>
               </div>

@@ -88,6 +88,7 @@ const clinicJsonLd: Record<string, unknown> = {
     { '@type': 'City', name: 'Hucknall' },
     { '@type': 'City', name: 'Nottingham' }
   ],
+  sameAs: [CLINIC_INFO.instagramUrl],
   founder: {
     '@type': 'Person',
     name: CLINIC_INFO.founder.name,

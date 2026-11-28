@@ -1,72 +1,19 @@
 'use client';
 
 import Image from 'next/image';
-import React, { useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
 import { CLINIC_INFO } from '@/data/siteData';
 import { CATALOG_COUNTS } from '@/lib/siteConfig';
 import { useConsultation } from '@/context/ConsultationContext';
-import { Mail, Phone, MapPin, Send, CheckCircle, ShieldCheck } from 'lucide-react';
+import { Mail, Phone, MapPin, ShieldCheck } from 'lucide-react';
 
 export default function Footer() {
   const { openConsultation } = useConsultation();
-  const [newsletterEmail, setNewsletterEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
-
-  const handleNewsletterSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (newsletterEmail) {
-      setSubscribed(true);
-      setTimeout(() => setSubscribed(false), 6000);
-      setNewsletterEmail('');
-    }
-  };
 
   return (
     <footer className="bg-[#07172c] text-slate-300 pt-16 pb-24 sm:pb-8 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Top Newsletter Card */}
-        <div className="bg-gradient-to-r from-[#0d2a4f] to-[#123866] rounded-2xl p-6 sm:p-8 mb-16 shadow-xl border border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="space-y-1 text-center md:text-left">
-            <span className="text-xs font-semibold uppercase tracking-wider text-cyan-300">
-              Stay in Touch with Clinical Skincare
-            </span>
-            <h3 className="text-xl sm:text-2xl font-serif font-bold text-white">
-              Join the Skin Medic Newsletter
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-300 max-w-md">
-              Receive medical skincare guidance from Roslyn Bolton, product release updates, and exclusive consultation offers.
-            </p>
-          </div>
-
-          <div className="w-full md:w-auto">
-            {subscribed ? (
-              <div className="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-5 py-3 rounded-xl flex items-center gap-2 text-xs font-medium">
-                <CheckCircle className="w-4 h-4 text-emerald-400" />
-                Thank you! You are now subscribed to our clinical updates.
-              </div>
-            ) : (
-              <form onSubmit={handleNewsletterSubmit} className="flex flex-col sm:flex-row gap-2 w-full md:w-96">
-                <input
-                  type="email"
-                  required
-                  placeholder="Enter your email address..."
-                  value={newsletterEmail}
-                  onChange={(e) => setNewsletterEmail(e.target.value)}
-                  className="px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-slate-400 text-xs focus:outline-none focus:ring-2 focus:ring-cyan-400 flex-1"
-                />
-                <button
-                  type="submit"
-                  className="px-5 py-2.5 rounded-xl bg-cyan-500 text-slate-950 font-bold text-xs hover:bg-cyan-400 transition flex items-center justify-center gap-1.5 shadow-md shadow-cyan-500/20"
-                >
-                  <Send className="w-3.5 h-3.5" />
-                  Subscribe
-                </button>
-              </form>
-            )}
-          </div>
-        </div>
-
         {/* 4 Main Footer Columns */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
           {/* Col 1: Brand & Founder */}
@@ -218,7 +165,7 @@ export default function Footer() {
               </div>
             </div>
 
-            <div className="pt-2">
+            <div className="pt-2 flex flex-wrap gap-2">
               <a
                 href={CLINIC_INFO.whatsappUrl}
                 target="_blank"
@@ -226,6 +173,19 @@ export default function Footer() {
                 className="inline-flex items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-600/20 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-600 hover:text-white transition"
               >
                 <span>WhatsApp Roslyn Bolton</span>
+              </a>
+              <a
+                href={CLINIC_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-pink-500/15 text-pink-200 border border-pink-400/30 hover:bg-pink-600 hover:text-white transition"
+              >
+                <svg className="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <span>{CLINIC_INFO.instagramHandle}</span>
               </a>
             </div>
           </div>

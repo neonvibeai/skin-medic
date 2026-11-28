@@ -166,12 +166,10 @@ export default function ProductDetailClient({
                   )}
                 </h1>
 
-                <div className="mt-4 flex items-baseline gap-4 pb-4 border-b border-slate-100">
-                  <span className="text-3xl font-bold text-slate-900">
-                    £{product.price.toFixed(2)}
-                  </span>
-                  <span className="text-xs text-slate-500">
-                    Recommended Retail Price (RRP)
+                <div className="mt-4 flex items-center gap-3 pb-4 border-b border-slate-100">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+                    <ShieldCheck className="w-3.5 h-3.5" />
+                    Clinic Exclusive — Consultation Required
                   </span>
                 </div>
 

@@ -90,17 +90,7 @@ export default async function ProductDetailPage({
     brand: {
       '@type': 'Brand',
       name: product.brand
-    },
-    ...(product.price > 0
-      ? {
-          offers: {
-            '@type': 'Offer',
-            priceCurrency: 'GBP',
-            price: product.price.toFixed(2),
-            url: productUrl
-          }
-        }
-      : {})
+    }
   };
 
   const breadcrumbJsonLd: Record<string, unknown> = {

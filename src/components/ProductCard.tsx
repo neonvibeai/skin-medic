@@ -136,11 +136,10 @@ export default function ProductCard({ product, onQuickView }: ProductCardProps) 
 
         {/* Price & Consultation Action */}
         <div className="mt-4 pt-3 border-t border-slate-100">
-          <div className="flex items-baseline justify-between mb-2">
+          <div className="flex items-center justify-between mb-2">
             <div>
-              <span className="text-xs text-slate-400 uppercase tracking-wider block">Price (RRP)</span>
-              <span className="text-lg font-bold text-slate-900">
-                {product.price > 0 ? `£${product.price.toFixed(2)}` : 'Consultation'}
+              <span className="text-xs text-slate-500 font-semibold">
+                Available via Consultation
               </span>
             </div>
             <div className="text-right">

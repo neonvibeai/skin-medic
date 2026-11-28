@@ -79,7 +79,7 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
                 </div>
                 <div className="text-[8px] text-slate-400 border-t border-slate-100 pt-1 w-full flex justify-between">
                   <span>CLINICAL</span>
-                  <span>RRP £{product.price.toFixed(2)}</span>
+                  <span>CONSULTATION</span>
                 </div>
               </div>
             </div>
@@ -107,9 +107,6 @@ export default function ProductModal({ product, onClose }: ProductModalProps) {
             </h3>
 
             <div className="flex items-center gap-3 mt-3 pb-3 border-b border-slate-100">
-              <span className="text-2xl font-bold text-slate-900">
-                £{product.price.toFixed(2)}
-              </span>
               <span className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 Available via Consultation

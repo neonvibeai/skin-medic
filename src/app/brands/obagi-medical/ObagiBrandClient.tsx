@@ -258,8 +258,6 @@ export default function ObagiMedicalBrandPage() {
                 className="ml-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 shadow-sm focus:outline-none focus:border-[#0a2240]"
               >
                 <option value="default">Sort: Default Order</option>
-                <option value="price-asc">Price: Low to High</option>
-                <option value="price-desc">Price: High to Low</option>
                 <option value="name-asc">Name: A to Z</option>
               </select>
             </div>

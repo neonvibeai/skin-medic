@@ -65,7 +65,7 @@ export default function TreatmentDetailClient({ treatment }: Props) {
 
           <div className="space-y-4 text-slate-600 font-light text-base sm:text-lg leading-relaxed border-t border-slate-100 pt-6">
             {treatment.description.split('\n\n').map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
+              <p key={idx} className="whitespace-pre-line">{paragraph}</p>
             ))}
           </div>
 
@@ -280,7 +280,7 @@ export default function TreatmentDetailClient({ treatment }: Props) {
                     </button>
 
                     {isOpen && (
-                      <div className="p-5 sm:p-6 bg-white border-t border-slate-100 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
+                      <div className="p-5 sm:p-6 bg-white border-t border-slate-100 text-sm sm:text-base text-slate-600 font-light leading-relaxed whitespace-pre-line">
                         {faq.a}
                       </div>
                     )}

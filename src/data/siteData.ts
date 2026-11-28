@@ -8,7 +8,7 @@ export const CLINIC_INFO = {
   founder: {
     name: 'Roslyn Bolton',
     title: 'Registered Nurse & Skin Specialist, Founder',
-    experience: 'Extensive clinical experience in dermatology and aesthetic nursing',
+    experience: '18 years of clinical experience in aesthetics, dermatology and skincare',
     quote: 'We believe everyone—regardless of age, gender, or skin type—deserves to feel confident in their own skin.'
   },
   address: {
@@ -23,6 +23,8 @@ export const CLINIC_INFO = {
   email: 'info@skinmedicskincare.com',
   whatsappNumber: '447956072102',
   whatsappUrl: 'https://wa.me/447956072102',
+  instagramUrl: 'https://www.instagram.com/skinmedicskincare/',
+  instagramHandle: '@skinmedicskincare',
   // Google Business profile search for the clinic (opens the rating and reviews panel)
   googleReviewsUrl: 'https://www.google.com/search?q=skin+medic+skin+care+hucknall',
   stats: {
@@ -71,6 +73,70 @@ export const REVIEWS: Review[] = [
     date: 'Clinical Case',
     quote: 'I have been using medical-grade skincare for almost 15 years. I love the way it\'s made my skin look. I have no wrinkles at 66 years of age and everyone guesses my age at least 10 years younger. When friends try to get me to use their high street products, I ask them why? Why try something different when I know what this has done for me! Wonderful products!',
     brand: 'Obagi Medical & ZO'
+  },
+  {
+    name: 'Lis',
+    role: 'Google Review',
+    rating: 5,
+    date: '4 weeks ago',
+    quote: 'I can’t recommend Roslyn and Lily enough! I first went to the clinic for my own skin and also took my son when he was struggling with acne. It’s so reassuring to know you’re in such knowledgeable, caring hands. They both take the time to listen, explain everything properly and make you feel comfortable, with absolutely no pressure or judgement. They’re genuinely lovely people who care about their clients and want the best for them.',
+    brand: 'Google Review'
+  },
+  {
+    name: 'Beverley Lancashire-Hunter',
+    role: 'Google Review',
+    rating: 5,
+    date: '2 years ago',
+    quote: 'What can I say Roslyn is amazing. The procedures I have had have really transformed me back to my old self and I feel happy and confident again. She makes you feel comfortable the minute you walk in the door and there is no upselling like some clinics. Also, the product range Zo Skin Health is fantastic and really works.',
+    brand: 'ZO Skin Health'
+  },
+  {
+    name: 'Sam Haywood',
+    role: 'Google Review',
+    rating: 5,
+    date: 'a month ago',
+    quote: 'Roslyn is a true professional, who puts you at ease throughout.\nEverything is explained throughout the procedure and she constantly checks on your welfare.\nA calm, welcoming clinic with fantastic staff.\nWill be back for my top up next year.\nThank you 💋',
+    brand: 'Google Review'
+  },
+  {
+    name: 'Kat',
+    role: 'Google Review',
+    rating: 5,
+    date: 'a year ago',
+    quote: 'Another fantastic experience at Skin Medic. Roslyn is so knowledgeable and makes you feel completely at ease during your appointment. Treatment results are perfect, I wouldn’t go anywhere else.',
+    brand: 'Google Review'
+  },
+  {
+    name: 'Lisa Morris',
+    role: 'Google Review',
+    rating: 5,
+    date: '3 weeks ago',
+    quote: 'Been coming here for a good few years now. Always very happy with the results and service I receive. Would happily recommend 100%',
+    brand: 'Google Review'
+  },
+  {
+    name: 'Cindy Cropley',
+    role: 'Google Review',
+    rating: 5,
+    date: '3 weeks ago',
+    quote: 'Tried many treatments and products here for a number of years. Always greeted with a friendly smile, professional service and excellent results. I can’t recommend Roslyn highly enough.',
+    brand: 'Google Review'
+  },
+  {
+    name: 'Lauretta Beharall',
+    role: 'Google Review',
+    rating: 5,
+    date: 'a month ago',
+    quote: 'Roslyn is extremely skilled. I have an anti aging injections. I feel she knows women want to still look themselves just the best version of.',
+    brand: 'Google Review'
+  },
+  {
+    name: 'Daniel Mallinder',
+    role: 'Google Review',
+    rating: 5,
+    date: '4 weeks ago',
+    quote: 'We cannot recommend Skin Medic Skin Care & Treatment highly enough! Roslyn and Lilly are absolutely amazing at what they do. From the moment you walk through the door, you feel welcomed, comfortable and completely looked after. Their knowledge, professionalism and attention to detail are second to none, and you can tell they genuinely care about achieving the very best results for their clients.\n\nWe have both had a range of treatments here, including Botox, skin peels and Profhilo, and we couldn\'t be happier with the results. We also use their ZO Skin Health skincare products, which have become a firm favourite as part of our skincare routines.\n\nRoslyn and Lilly are not only incredibly talented, but they take the time to understand your individual needs, offer honest advice and make you feel in the safest possible hands. Their passion for what they do really shines through, and the whole experience is always exceptional.\n\nIf you\'re looking for a clinic where expertise, outstanding treatments and genuine care go hand in hand, we wouldn\'t hesitate to recommend Skin Medic. We wouldn\'t go anywhere else!\n\nThank you, Roslyn and Lilly, for always looking after us and helping us feel our absolute best. You\'re both fabulous! ❤️ Love Julie & Daniel x',
+    brand: 'Google Review'
   }
 ];
 

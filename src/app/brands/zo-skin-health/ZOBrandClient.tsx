@@ -33,6 +33,12 @@ const ZO_HERO_SLIDES: Slide[] = [
     alt: 'Skin Medic patient before and after ZO Skin Health protocol',
     caption: 'Comprehensive Skin Rejuvenation',
     tagline: 'Skin Medic Patient Transformation'
+  },
+  {
+    src: '/images/brands/obagi-3.webp',
+    alt: 'Before and after pigmentation and tone transformation clinical result',
+    caption: 'Pigmentation & Tone Transformation',
+    tagline: 'Clinical Before & After Result'
   }
 ];
 
@@ -268,13 +274,11 @@ export default function ZOSkinHealthBrandPage() {
 
               <select
                 value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as 'default' | 'price-asc' | 'price-desc' | 'name-asc')}
+                onChange={(e) => setSortBy(e.target.value as 'default' | 'name-asc')}
                 aria-label="Sort ZO products"
                 className="ml-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 shadow-sm focus:outline-none focus:border-[#0a2240]"
               >
                 <option value="default">Sort: Default Order</option>
-                <option value="price-asc">Price: Low to High</option>
-                <option value="price-desc">Price: High to Low</option>
                 <option value="name-asc">Name: A to Z</option>
               </select>
             </div>

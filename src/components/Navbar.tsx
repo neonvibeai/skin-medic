@@ -203,9 +203,6 @@ export default function Navbar() {
                             >
                               {p.brand === 'ZO Skin Health' ? 'ZO\u00A0Skin\u00A0Health' : 'Obagi\u00A0Medical'}
                             </span>
-                            <span className="text-xs font-bold text-[#0a2240]">
-                              £{p.price.toFixed(2)}
-                            </span>
                           </div>
                         </div>
 
@@ -427,7 +424,6 @@ export default function Navbar() {
                           <span className="text-[10px] text-slate-500 font-semibold">
                             {p.brand === 'ZO Skin Health' ? 'ZO® Skin Health' : 'Obagi® Medical'}
                           </span>
-                          <span className="text-[11px] font-bold text-[#0a2240]">£{p.price.toFixed(2)}</span>
                         </div>
                       </div>
                     </Link>

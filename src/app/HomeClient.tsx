@@ -159,7 +159,7 @@ export default function HomePage() {
                 {siteContent.welcome.heading}
               </h2>
 
-              <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light text-left">
+              <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light text-left whitespace-pre-line">
                 {siteContent.welcome.body}
               </p>
 
@@ -224,6 +224,49 @@ export default function HomePage() {
                       >
                         Free skincare consultation
                       </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+    
+              {/* Lily Appleton Goldstraw Card */}
+              <div className="bg-[#0a2240]/85 backdrop-blur-xl rounded-3xl p-6 sm:p-8 border border-white/20 shadow-2xl">
+                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                  <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden shrink-0 border-2 border-cyan-400/60 shadow-xl ring-2 ring-white/10">
+                    <Image
+                      src="/images/lily-appleton-goldstraw.jpg"
+                      alt="Lily Appleton Goldstraw - Qualified Aesthetician & ZO Skin Health Skincare Specialist"
+                      className="w-full h-full object-cover object-top"
+                      width={682}
+                      height={1024}
+                      sizes="200px"
+                    />
+                  </div>
+
+                  <div className="flex-1 space-y-2 text-center sm:text-left">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                      <h3 className="font-serif font-bold text-xl text-white">
+                        Lily Appleton Goldstraw
+                      </h3>
+                    </div>
+
+                    <div className="text-xs text-cyan-200 font-semibold tracking-wide">
+                      Qualified Aesthetician &amp; ZO® Skin Health Skincare Specialist
+                    </div>
+
+                    <div className="text-xs text-slate-200 font-light leading-relaxed pt-1 space-y-2 text-left">
+                      <p>
+                        Lily is a qualified aesthetician and ZO® Skin Health skincare specialist working with Skin Medic Skincare.
+                      </p>
+                      <p>
+                        With a passion for skin health and facial rejuvenation, Lily provides a personalised approach to skincare, tailoring treatments and skincare recommendations to each client’s individual needs and concerns.
+                      </p>
+                      <p>
+                        Her focus is on helping clients achieve healthier, radiant and more confident skin through professional skincare treatments and science-led skincare solutions.
+                      </p>
+                      <p>
+                        Lily is dedicated to providing a welcoming, professional and attentive experience, supporting each client throughout their skincare journey.
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -663,7 +706,7 @@ export default function HomePage() {
                 </div>
 
                 <h3 className="font-serif font-bold text-xl text-white mb-2.5">
-                  Your Personalised Skin Plan
+                  Bespoke Skincare and Treatment Plan
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-100 leading-relaxed font-light">
                   Based on your consultation, your Skin Expert will design a tailored treatment plan using clinically proven, medical-grade products from ZO and Obagi chosen specifically for your skin type.
@@ -856,7 +899,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {REVIEWS.slice(0, 3).map((r, idx) => (
+            {REVIEWS.map((r, idx) => (
               <div
                 key={idx}
                 className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between"
@@ -867,7 +910,7 @@ export default function HomePage() {
                       <Star key={i} className="w-4 h-4 fill-amber-400" />
                     ))}
                   </div>
-                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed italic">
+                  <p className="text-xs sm:text-sm text-slate-700 leading-relaxed italic whitespace-pre-line">
                     &ldquo;{r.quote}&rdquo;
                   </p>
                 </div>
@@ -968,6 +1011,61 @@ export default function HomePage() {
                       ✓ More refreshed look
                     </span>
                   </div>
+                </div>
+              </div>
+              {/* Laura Atkinson */}
+              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200/60 flex flex-col sm:flex-row gap-5 items-center">
+                <div className="w-full sm:w-44 h-56 sm:h-48 rounded-xl overflow-hidden shrink-0 border border-slate-200 shadow-sm">
+                  <Image
+                    src="/images/laura-atkinson.jpg"
+                    alt="Laura Atkinson - Skin Medic Patient"
+                    className="w-full h-full object-cover object-[center_20%]"
+                    width={682}
+                    height={1024}
+                    sizes="300px"
+                  />
+                </div>
+                <div className="flex-1 space-y-2">
+                  <div className="flex items-center justify-between">
+                    <span className="font-bold text-sm text-slate-900">Laura Atkinson</span>
+                    <span className="text-[10px] font-semibold bg-[#002447] text-cyan-200 px-2 py-0.5 rounded">
+                      ZO Skin Health
+                    </span>
+                  </div>
+                  <div className="text-xs font-semibold text-[#0a2240]">
+                    Verified Patient • 2025
+                  </div>
+                  <p className="text-xs text-slate-600 italic leading-relaxed">
+                    &ldquo;I didn&apos;t realise I needed a new skin care regime until I saw how tired my skin looked with obvious large pores and pigmentation spots from pregnancy! Decided to start using ZO products to see if it made a difference and I will never go back! I had a thorough consultation with Roslyn who recommended a routine and the difference it had made is amazing! For the first time in a long time (I&apos;m now 44) I don&apos;t wear any makeup on my skin for work! My pore size has visibly reduced and my pigmentation spots are no longer noticeable.&rdquo;
+                  </p>
+                </div>
+              </div>
+
+              {/* Garry Marino */}
+              <div className="bg-slate-50 rounded-2xl p-6 border border-slate-200/60 flex flex-col sm:flex-row gap-5 items-center">
+                <div className="w-full sm:w-44 h-56 sm:h-48 rounded-xl overflow-hidden shrink-0 border border-slate-200 shadow-sm">
+                  <Image
+                    src="/images/garry-marino.jpg"
+                    alt="Garry Marino - Skin Medic Patient"
+                    className="w-full h-full object-cover object-[center_20%]"
+                    width={682}
+                    height={1024}
+                    sizes="300px"
+                  />
+                </div>
+                <div className="flex-1 space-y-2">
+                  <div className="flex items-center justify-between">
+                    <span className="font-bold text-sm text-slate-900">Garry Marino</span>
+                    <span className="text-[10px] font-semibold bg-[#002447] text-cyan-200 px-2 py-0.5 rounded">
+                      ZO Skin Health
+                    </span>
+                  </div>
+                  <div className="text-xs font-semibold text-[#0a2240]">
+                    Verified Patient • 2025
+                  </div>
+                  <p className="text-xs text-slate-600 italic leading-relaxed">
+                    &ldquo;I have been using ZO skin products for a couple of years and absolutely love them. Roslyn has been amazing in helping me with my skin journey and I would recommend the clinic and ZO to anyone looking for genuine, noticeable changes in skin tone and resilience.&rdquo;
+                  </p>
                 </div>
               </div>
             </div>

@@ -367,43 +367,6 @@
     "legacySlug": "calming-toner-6481"
   },
   {
-    "id": "6484",
-    "slug": "zo-complexion-clearing-masque",
-    "name": "Complexion Clearing Masque – 85 g",
-    "brand": "ZO Skin Health",
-    "price": 0,
-    "salePrice": null,
-    "inStock": true,
-    "images": [
-      "https://skinmedicskincare.com/wp-content/uploads/2026/05/1-6.webp",
-      "https://skinmedicskincare.com/wp-content/uploads/2026/05/2-5.webp"
-    ],
-    "localImages": [
-      "/wp-content/uploads/2026/05/1-6.webp",
-      "/wp-content/uploads/2026/05/2-5.webp"
-    ],
-    "categories": [
-      "Acne & Blemishes",
-      "ZO Skin Health"
-    ],
-    "isFeatured": false,
-    "isMostLoved": false,
-    "orderIndex": 10,
-    "capacity": "85 g",
-    "activeConcentration": "10% Sulfur, Kaolin, Bentonite, Glycerin",
-    "indication": "Oily, congested, acne-prone skin, acute inflammatory papules, and excess shine.",
-    "officialCardUrl": "https://zoskinhealth.co.uk/products/complexion-clearing-masque",
-    "auditStatus": "Zweryfikowany",
-    "shortDescription": "Oily, congested, acne-prone skin, acute inflammatory papules, and excess shine. Active complex: 10% Sulfur, Kaolin, Bentonite, Glycerin.",
-    "description": "Oily, congested, acne-prone skin, acute inflammatory papules, and excess shine.\n\nActive / Key Complex: 10% Sulfur, Kaolin, Bentonite, Glycerin (85 g)\n\nClinical Benefits:\n• Therapeutic 10% Sulfur formula treats and prevents acne breakouts and blackheads\n• Dual natural clays (Kaolin and Bentonite) absorb sebum, surface oils, and debris\n• Calms inflammation and reduces post-breakout redness\n• Can be utilised as a full-face weekly treatment or targeted overnight blemish spot treatment",
-    "howToUse": "Apply a generous layer to cleansed face, avoiding the eye area. Leave on for 10–15 minutes until dry. Rinse thoroughly with warm water. Use 2–3 times per week. For spot treatment, dab directly onto blemishes and leave overnight.",
-    "ingredients": "• Sulfur 10.0%: Clinically validated active that reduces sebum, kills P. acnes bacteria, and unclogs follicles\n• Kaolin & Bentonite: Purifying mineral clays that detoxify and mattify congested pores\n• Glycerin: Counteracts potential dryness and preserves barrier hydration\n• Eucalyptus Globulus Leaf Oil: Natural antiseptic providing a cooling, purifying sensation",
-    "benefits": "• Therapeutic 10% Sulfur formula treats and prevents acne breakouts and blackheads\n• Dual natural clays (Kaolin and Bentonite) absorb sebum, surface oils, and debris\n• Calms inflammation and reduces post-breakout redness\n• Can be utilised as a full-face weekly treatment or targeted overnight blemish spot treatment",
-    "safetyInfo": "Contains 10% Sulfur. Do not use on broken or widespread peeling skin. If excessive dryness or flaking occurs, reduce usage frequency to once weekly.",
-    "storage": "Store at controlled room temperature (15°C–30°C) away from direct sunlight.",
-    "legacySlug": "complexion-clearing-masque-6484"
-  },
-  {
     "id": "6487",
     "slug": "zo-complexion-clarifying-serum",
     "name": "Complexion Clarifying Serum – 50 ml",
@@ -2645,5 +2608,35 @@
     "storage": "Store at controlled room temperature (15°C–30°C) away from direct sunlight.",
     "mostLovedOrder": 12,
     "legacySlug": "tint-broad-spectrum-spf-50-warm-6292"
+  },
+  {
+    "id": "zo-neck-cream",
+    "slug": "zo-neck-cream",
+    "name": "ZO® Neck Cream",
+    "brand": "ZO Skin Health",
+    "price": 0,
+    "salePrice": null,
+    "categories": [
+      "Ageing Skin",
+      "Firming",
+      "ZO Skin Health"
+    ],
+    "description": "A targeted firming and lifting cream formulated for the delicate skin of the neck and décolletage. Helps improve the appearance of skin laxity, fine lines, crepey texture and uneven tone for a smoother, firmer contour.",
+    "shortDescription": "Targeted firming and lifting treatment for the neck and décolletage.",
+    "howToUse": "Apply evenly to clean, dry skin on the neck and décolletage morning and evening using upward strokes, or as directed by your skin specialist.",
+    "ingredients": "ZO® Skin Health firming complex, peptides, antioxidants and barrier-supporting emollients.",
+    "safetyInfo": "For external use only. Consultation recommended prior to starting medical-grade skincare.",
+    "benefits": "Supports firmer-looking skin along the neck and jawline, smooths crepey texture and improves hydration.",
+    "storage": "Store at room temperature away from direct sunlight.",
+    "isFeatured": true,
+    "isMostLoved": false,
+    "images": [
+      "/images/brands/zo-2.jpg"
+    ],
+    "localImages": [
+      "/images/brands/zo-2.jpg"
+    ],
+    "inStock": true,
+    "orderIndex": 10
   }
 ]

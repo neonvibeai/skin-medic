@@ -52,7 +52,7 @@ export default function AboutPage() {
                 Roslyn Bolton
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed">
-                With years of experience in skin care, Roslyn offers a professional, personalised approach, taking time to understand your skin concerns and guide you through your skincare routine.
+                With 18 years of experience in aesthetics and skincare, Roslyn offers a professional, personalised approach, taking time to understand your skin concerns and guide you through your skincare routine.
               </p>
               <p className="text-sm text-slate-600 leading-relaxed">
                 Known for her compassionate approach and deep expertise, she has become a trusted name in clinical skincare. She believes that healthy skin requires an expert-led, tailored strategy—not generic trends.
@@ -63,7 +63,7 @@ export default function AboutPage() {
                   ✓ Certified ZO® Skin Health Expert
                 </span>
                 <span className="px-3 py-1 rounded-lg bg-blue-50 text-[#0a2240] font-semibold">
-                  ✓ Certified Obagi® Medical Prescriber
+                  ✓ Obagi® Medical Expert
                 </span>
                 <span className="px-3 py-1 rounded-lg bg-blue-50 text-[#0a2240] font-semibold">
                   ✓ UK Registered Healthcare Practitioner
@@ -79,11 +79,28 @@ export default function AboutPage() {
             Our Mission & Clinical Philosophy
           </span>
           <h2 className="text-2xl sm:text-3xl font-serif font-normal text-slate-900 leading-snug">
-            Bridging the gap between the dermatologist&apos;s office and your daily routine.
+            Where Science, Aesthetics and Luxury Come Together
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 font-light leading-relaxed">
-            Skin Medic Skin Care Clinic is your dedicated partner in achieving optimal skin health, offering a curated range of medical-grade skincare solutions that bridge the gap between the dermatologist&apos;s office and your daily routine. Our clinically formulated products are powered by pharmaceutical-grade concentrations of proven active ingredients, meticulously designed to deliver visible, transformative results for concerns like ageing, acne, hyperpigmentation, and sensitivity. More than just products, we provide a professional, guided approach to skincare, empowering you with the effective tools and expert knowledge necessary to reveal a healthier, more radiant, and confident complexion. This is where clinical efficacy meets personalised care, ensuring your skin receives the professional treatment it deserves.
-          </p>
+          <div className="space-y-4 text-sm sm:text-base text-slate-600 font-light leading-relaxed">
+            <p>
+              At Skin Medic Skincare, our mission is to deliver exceptional, personalised care through advanced medical-grade skincare, bespoke aesthetic treatments and luxurious facial experiences.
+            </p>
+            <p>
+              As a nurse-led clinic, we combine clinical expertise with scientifically formulated skincare and advanced treatment techniques to promote long-term skin health and natural-looking facial rejuvenation.
+            </p>
+            <p>
+              We believe every face is unique. Our bespoke approach focuses on restoring, rejuvenating and enhancing your natural beauty, whilst respecting your individuality and maintaining facial harmony.
+            </p>
+            <p>
+              Our luxury facials, professional skin peels and advanced microneedling treatments combine results-driven skincare with relaxation and indulgence, creating an exceptional experience without compromising on clinical standards.
+            </p>
+            <p>
+              Patient safety, integrity, professionalism and excellence are at the heart of everything we do.
+            </p>
+            <p className="font-medium text-slate-800">
+              Our philosophy is simple: to enhance natural beauty, restore confidence and inspire healthy, radiant skin at every stage of life.
+            </p>
+          </div>
         </div>
 
         {/* Our Standards */}
