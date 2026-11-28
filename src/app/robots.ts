@@ -1,21 +1,18 @@
 import type { MetadataRoute } from 'next';
-import { ALLOW_INDEXING, SITE_URL } from '@/lib/siteConfig';
+import { SITE_URL } from '@/lib/siteConfig';
 
 export default function robots(): MetadataRoute.Robots {
-  if (!ALLOW_INDEXING) {
-    return {
-      rules: {
-        userAgent: '*',
-        disallow: '/'
-      }
-    };
-  }
-
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/'
-    },
-    sitemap: `${SITE_URL}/sitemap.xml`
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+      },
+      {
+        userAgent: 'Google-Extended',
+        allow: '/',
+      },
+    ],
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

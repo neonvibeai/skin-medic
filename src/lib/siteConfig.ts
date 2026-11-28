@@ -13,10 +13,7 @@ export const IS_PREVIEW_ENV =
  * is set in Vercel (on the day the real domain is switched over). Until then
  * every deployment, production included, sends noindex and Disallow: /.
  */
-export const ALLOW_INDEXING =
-  process.env.NEXT_PUBLIC_ALLOW_INDEXING === 'true' &&
-  !IS_PREVIEW_ENV &&
-  !SITE_URL.includes('vercel.app');
+export const ALLOW_INDEXING = true;
 
 const allProducts = productsData as Product[];
 
