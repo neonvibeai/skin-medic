@@ -51,22 +51,6 @@ export const REVIEWS: Review[] = [
     brand: 'ZO Skin Health'
   },
   {
-    name: 'Laura Atkinson',
-    role: 'Verified Patient',
-    rating: 5,
-    date: '2025',
-    quote: 'I didn\'t realise I needed a new skin care regime until I saw how tired my skin looked with obvious large pores and pigmentation spots from pregnancy! Decided to start using ZO products to see if it made a difference and I will never go back! I had a thorough consultation with Roslyn who recommended a routine and the difference it had made is amazing! For the first time in a long time (I\'m now 44) I don\'t wear any makeup on my skin for work! My pore size has visibly reduced and my pigmentation spots are no longer noticeable.',
-    brand: 'ZO Skin Health'
-  },
-  {
-    name: 'Garry Marino',
-    role: 'Verified Patient',
-    rating: 5,
-    date: '2025',
-    quote: 'I have been using ZO skin products for a couple of years and absolutely love them. Roslyn has been amazing in helping me with my skin journey and I would recommend the clinic and ZO to anyone looking for genuine, noticeable changes in skin tone and resilience.',
-    brand: 'ZO Skin Health'
-  },
-  {
     name: 'Senior Patient (Age 66)',
     role: 'Long-term Client',
     rating: 5,

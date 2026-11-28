@@ -254,20 +254,9 @@ export default function HomePage() {
                       Qualified Aesthetician &amp; ZO® Skin Health Skincare Specialist
                     </div>
 
-                    <div className="text-xs text-slate-200 font-light leading-relaxed pt-1 space-y-2 text-left">
-                      <p>
-                        Lily is a qualified aesthetician and ZO® Skin Health skincare specialist working with Skin Medic Skincare.
-                      </p>
-                      <p>
-                        With a passion for skin health and facial rejuvenation, Lily provides a personalised approach to skincare, tailoring treatments and skincare recommendations to each client’s individual needs and concerns.
-                      </p>
-                      <p>
-                        Her focus is on helping clients achieve healthier, radiant and more confident skin through professional skincare treatments and science-led skincare solutions.
-                      </p>
-                      <p>
-                        Lily is dedicated to providing a welcoming, professional and attentive experience, supporting each client throughout their skincare journey.
-                      </p>
-                    </div>
+                    <p className="text-xs text-slate-200 font-light leading-relaxed pt-1">
+                      Lily helps clients achieve healthier, more radiant skin through tailored facials and science-led skincare.
+                    </p>
 
                     <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                       <button
