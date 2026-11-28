@@ -129,14 +129,6 @@ export const REVIEWS: Review[] = [
     date: 'a month ago',
     quote: 'Roslyn is extremely skilled. I have an anti aging injections. I feel she knows women want to still look themselves just the best version of.',
     brand: 'Google Review'
-  },
-  {
-    name: 'Daniel Mallinder',
-    role: 'Google Review',
-    rating: 5,
-    date: '4 weeks ago',
-    quote: 'We cannot recommend Skin Medic Skin Care & Treatment highly enough! Roslyn and Lilly are absolutely amazing at what they do. From the moment you walk through the door, you feel welcomed, comfortable and completely looked after. Their knowledge, professionalism and attention to detail are second to none, and you can tell they genuinely care about achieving the very best results for their clients.\n\nWe have both had a range of treatments here, including Botox, skin peels and Profhilo, and we couldn\'t be happier with the results. We also use their ZO Skin Health skincare products, which have become a firm favourite as part of our skincare routines.\n\nRoslyn and Lilly are not only incredibly talented, but they take the time to understand your individual needs, offer honest advice and make you feel in the safest possible hands. Their passion for what they do really shines through, and the whole experience is always exceptional.\n\nIf you\'re looking for a clinic where expertise, outstanding treatments and genuine care go hand in hand, we wouldn\'t hesitate to recommend Skin Medic. We wouldn\'t go anywhere else!\n\nThank you, Roslyn and Lilly, for always looking after us and helping us feel our absolute best. You\'re both fabulous! ❤️ Love Julie & Daniel x',
-    brand: 'Google Review'
   }
 ];
 

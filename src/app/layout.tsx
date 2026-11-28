@@ -48,6 +48,15 @@ export const metadata: Metadata = {
     'ZO Cleanser'
   ],
   authors: [{ name: CLINIC_INFO.founder.name }],
+  icons: {
+    icon: [
+      { url: '/images/skin-medic-logo.png', type: 'image/png' },
+    ],
+    apple: [
+      { url: '/images/skin-medic-logo.png', type: 'image/png' },
+    ],
+    shortcut: '/images/skin-medic-logo.png',
+  },
   ...(shouldNoIndex
     ? {
         robots: {

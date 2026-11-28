@@ -268,6 +268,16 @@ export default function HomePage() {
                         Lily is dedicated to providing a welcoming, professional and attentive experience, supporting each client throughout their skincare journey.
                       </p>
                     </div>
+
+                    <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                      <button
+                        onClick={() => openConsultation('Personal Skincare Consultation with Lily')}
+                        className="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs border border-white/20 transition flex items-center justify-center gap-2 cursor-pointer"
+                      >
+                        <Calendar className="w-3.5 h-3.5 text-cyan-300" />
+                        Book a consultation
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>

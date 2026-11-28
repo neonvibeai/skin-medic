@@ -35,10 +35,10 @@ const ZO_HERO_SLIDES: Slide[] = [
     tagline: 'Skin Medic Patient Transformation'
   },
   {
-    src: '/images/brands/obagi-3.webp',
-    alt: 'Before and after pigmentation and tone transformation clinical result',
+    src: '/images/brands/obagi-1.jpg',
+    alt: 'Obagi Medical pigmentation and skin tone transformation before and after',
     caption: 'Pigmentation & Tone Transformation',
-    tagline: 'Clinical Before & After Result'
+    tagline: 'Obagi® Nu-Derm® & Obagi-C® Clinical Results'
   }
 ];
 

@@ -73,6 +73,64 @@ export default function AboutPage() {
           </div>
         </div>
 
+        {/* Lily Appleton Goldstraw Bio Card */}
+        <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-sm">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div className="md:col-span-5 flex flex-col items-center text-center">
+              <div className="w-52 h-52 rounded-3xl overflow-hidden shadow-xl border-4 border-white ring-1 ring-slate-200">
+                <Image
+                  src="/images/lily-appleton-goldstraw.jpg"
+                  alt="Lily Appleton Goldstraw - Qualified Aesthetician & ZO Skin Health Skincare Specialist"
+                  className="w-full h-full object-cover object-top"
+                  width={682}
+                  height={1024}
+                  sizes="208px"
+                />
+              </div>
+            </div>
+
+            <div className="md:col-span-7 space-y-4">
+              <span className="text-xs font-bold text-[#0a2240] uppercase tracking-widest">
+                Qualified Aesthetician &amp; ZO® Skin Health Skincare Specialist
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
+                Lily Appleton Goldstraw
+              </h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Lily is a qualified aesthetician and ZO® Skin Health skincare specialist working with Skin Medic Skincare.
+              </p>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                With a passion for skin health and facial rejuvenation, Lily provides a personalised approach to skincare, tailoring treatments and skincare recommendations to each client’s individual needs and concerns.
+              </p>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Her focus is on helping clients achieve healthier, radiant and more confident skin through professional skincare treatments and science-led skincare solutions.
+              </p>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Lily is dedicated to providing a welcoming, professional and attentive experience, supporting each client throughout their skincare journey.
+              </p>
+
+              <div className="pt-2 flex flex-wrap gap-2 text-xs">
+                <span className="px-3 py-1 rounded-lg bg-blue-50 text-[#0a2240] font-semibold">
+                  ✓ Qualified Aesthetician
+                </span>
+                <span className="px-3 py-1 rounded-lg bg-blue-50 text-[#0a2240] font-semibold">
+                  ✓ ZO® Skin Health Skincare Specialist
+                </span>
+              </div>
+
+              <div className="pt-2">
+                <button
+                  onClick={() => openConsultation('Personal Skincare Consultation with Lily')}
+                  className="px-6 py-3 rounded-xl bg-[#0a2240] text-white font-bold text-xs uppercase tracking-wider hover:bg-[#123661] shadow-md transition inline-flex items-center gap-2 cursor-pointer"
+                >
+                  <Calendar className="w-4 h-4 text-cyan-300" />
+                  Book a consultation
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Clinic Mission & Medical Efficacy */}
         <div className="bg-white rounded-3xl p-8 sm:p-12 border border-slate-200/80 shadow-sm space-y-4">
           <span className="text-xs font-bold uppercase tracking-wider text-[#0a2240]">
