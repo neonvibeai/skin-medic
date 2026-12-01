@@ -51,14 +51,6 @@ export const REVIEWS: Review[] = [
     brand: 'ZO Skin Health'
   },
   {
-    name: 'Senior Patient (Age 66)',
-    role: 'Long-term Client',
-    rating: 5,
-    date: 'Clinical Case',
-    quote: 'I have been using medical-grade skincare for almost 15 years. I love the way it\'s made my skin look. I have no wrinkles at 66 years of age and everyone guesses my age at least 10 years younger. When friends try to get me to use their high street products, I ask them why? Why try something different when I know what this has done for me! Wonderful products!',
-    brand: 'Obagi Medical & ZO'
-  },
-  {
     name: 'Lis',
     role: 'Google Review',
     rating: 5,

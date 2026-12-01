@@ -83,7 +83,14 @@ ${formData.notes ? `*Notes:* ${formData.notes}` : ''}`;
             <div className="mt-4 p-3 bg-white/10 rounded-xl border border-white/15 flex items-center gap-3">
               <div className="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-pulse"></div>
               <p className="text-xs text-slate-100">
-                Enquiring about prescription product: <span className="font-semibold text-white underline">{selectedProduct}</span>
+                {selectedProduct.toLowerCase().includes('consultation') ? (
+                  <span className="font-semibold text-white">{selectedProduct}</span>
+                ) : (
+                  <>
+                    Enquiring about prescription product:{' '}
+                    <span className="font-semibold text-white underline">{selectedProduct}</span>
+                  </>
+                )}
               </p>
             </div>
           )}

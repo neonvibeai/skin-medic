@@ -207,7 +207,7 @@ export default function TreatmentDetailClient({ treatment }: Props) {
 
                     <div className="space-y-2 text-sm text-slate-600 font-light leading-relaxed">
                       {item.description.split('\n\n').map((p, i) => (
-                        <p key={i}>{p}</p>
+                        <p key={i} className="whitespace-pre-line">{p}</p>
                       ))}
                     </div>
 
